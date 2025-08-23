@@ -1,0 +1,11 @@
+.venv/
+.pylintrc
+__pycache__/
+
+.vscode
+.idea
+.env
+
+sitewomen/db.json
+media/
+debug.log
